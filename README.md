@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-GOGJ001011HCLNRNA3
+GOGJ001011HCLNRNA3
